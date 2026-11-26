@@ -1,0 +1,15 @@
+{
+  "navHome":"Home","navFlights":"Flights","navPackages":"Packages","navOmra":"Umrah & Hajj","navDestinations":"Destinations","navAbout":"About","navContact":"Contact",
+  "contactUs":"Get in touch","heroEyebrow":"Your next story starts here","heroTitle":"The world is closer than you think.","heroText":"Depart from Tunisia, get thoughtful advice, and travel your way.",
+  "flights":"Flights","packages":"Packages","pilgrimage":"Umrah & Hajj","hotels":"Hotels","search":"Search","from":"From","to":"To","departure":"Departure","return":"Return",
+  "passengers":"Travellers","cabin":"Cabin","allOffers":"Explore all offers","popular":"Go somewhere wonderful","popularSub":"Hand-picked escapes for wherever life takes you next.",
+  "deals":"A little something special","why":"Travel with confidence","newsletter":"A little inspiration for your inbox","newsletterText":"Travel ideas and selected offers, never too often.",
+  "email":"Email address","subscribe":"Sign me up","footerText":"Thoughtful journeys, starting in Tunisia.","indicative":"Indicative information; please verify before travel",
+  "results":"Available flights","noResults":"No flights match these criteria.","select":"Select","quote":"Request a quote","details":"Discover","fromPrice":"From",
+  "home":"Home","sort":"Sort by","cheapest":"Lowest price","fastest":"Fastest","earliest":"Earliest departure","filters":"Filters","adults":"Adults","children":"Children","infants":"Infants",
+  "oneWay":"One way","roundTrip":"Round trip","economy":"Economy","bookRequest":"Request this booking","required":"Required field",
+  "name":"Full name (as on passport)","nationality":"Nationality","birthDate":"Date of birth","phone":"Phone","sendWhatsApp":"Continue on WhatsApp",
+  "print":"Print summary","allPackages":"All packages","allDestinations":"All destinations","paymentInfo":"Payment options at the agency",
+  "faq":"Frequently asked questions","newsletterSuccess":"Thanks, your signup has been saved on this device.",
+  "tabHotelsNote":"We can help find a stay that suits your trip. Contact our team for availability."
+}

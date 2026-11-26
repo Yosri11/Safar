@@ -1,0 +1,13 @@
+{
+  "name": "Safar Tunisie — Voyages & découvertes",
+  "short_name": "Safar Tunisie",
+  "description": "Des voyages sincères, au départ de Tunisie.",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffefa",
+  "theme_color": "#124e59",
+  "icons": [
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

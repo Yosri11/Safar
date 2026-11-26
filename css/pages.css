@@ -1,0 +1,24 @@
+.page-hero { padding-block: 4.5rem; color: white; background: linear-gradient(110deg, var(--color-primary-deep), var(--color-primary)); }
+.page-hero h1 { max-width: 800px; margin-block-end: .6rem; font-size: clamp(2.3rem, 5vw, 3.6rem); }
+.page-hero p { max-width: 720px; margin: 0; color: #dcebe6; }
+.content-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(250px, .7fr); gap: 2rem; }
+.content-panel { padding: 1.5rem; border: 1px solid var(--color-line); border-radius: var(--radius-md); background: var(--color-paper); }
+.itinerary { display: grid; gap: 1rem; }
+.itinerary article { position: relative; padding-inline-start: 1.4rem; border-inline-start: 2px solid var(--color-accent); }
+.itinerary article::before { position: absolute; inset-inline-start: -.42rem; inset-block-start: .35rem; width: .7rem; height: .7rem; border-radius: 50%; background: var(--color-accent); content: ""; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+.contact-form { display: grid; gap: 1rem; }
+.map-frame { width: 100%; min-height: 320px; border: 0; border-radius: var(--radius-md); }
+.empty-state { padding: 2rem; text-align: center; border: 1px dashed #aebdb8; border-radius: var(--radius-md); background: var(--color-sand); }
+.empty-state p { color: var(--color-muted); }
+.notice { padding: 1rem; border-inline-start: 4px solid var(--color-accent); border-radius: var(--radius-sm); background: var(--color-sand); }
+@media(max-width: 750px) { .content-layout, .contact-grid { grid-template-columns: 1fr; } }
+@media print {
+  #site-header, #site-footer, .no-print, button { display: none !important; }
+  body { color: #111; background: white; }
+  .container { width: 100%; }
+}
+@media print {
+  .booking-dialog { position: static; display: block; width: 100%; max-height: none; margin: 0; overflow: visible; box-shadow: none; }
+  .booking-dialog::backdrop { display: none; }
+}

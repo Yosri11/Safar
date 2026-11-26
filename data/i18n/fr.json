@@ -1,0 +1,15 @@
+{
+  "navHome":"Accueil","navFlights":"Vols","navPackages":"Séjours","navOmra":"Omra & Hajj","navDestinations":"Destinations","navAbout":"À propos","navContact":"Contact",
+  "contactUs":"Nous contacter","heroEyebrow":"Votre prochaine histoire commence ici","heroTitle":"Le monde est plus proche qu’on ne le croit.","heroText":"Des départs de Tunisie, des conseils qui comptent et un voyage pensé autour de vous.",
+  "flights":"Vols","packages":"Séjours","pilgrimage":"Omra & Hajj","hotels":"Hôtels","search":"Rechercher","from":"Départ","to":"Destination","departure":"Aller","return":"Retour",
+  "passengers":"Voyageurs","cabin":"Classe","allOffers":"Voir toutes les offres","popular":"Partir, tout simplement","popularSub":"Des escapades choisies pour vos prochaines envies.",
+  "deals":"Les bonnes occasions","why":"Le voyage, en toute confiance","newsletter":"Un peu d’évasion dans votre boîte mail","newsletterText":"Recevez nos idées de voyage et offres du moment, sans excès.",
+  "email":"Adresse e-mail","subscribe":"Je m’inscris","footerText":"Des voyages sincères, au départ de Tunisie.","indicative":"Informations indicatives, à vérifier avant le départ",
+  "results":"Vols disponibles","noResults":"Aucun vol ne correspond à ces critères.","select":"Choisir","quote":"Demander un devis","details":"Découvrir","fromPrice":"À partir de",
+  "home":"Accueil","sort":"Trier par","cheapest":"Moins cher","fastest":"Plus rapide","earliest":"Départ tôt","filters":"Filtres","adults":"Adultes","children":"Enfants","infants":"Bébés",
+  "oneWay":"Aller simple","roundTrip":"Aller-retour","economy":"Économique","bookRequest":"Demander cette réservation","required":"Champ obligatoire",
+  "name":"Nom complet (comme sur le passeport)","nationality":"Nationalité","birthDate":"Date de naissance","phone":"Téléphone","sendWhatsApp":"Continuer sur WhatsApp",
+  "print":"Imprimer le récapitulatif","allPackages":"Tous les séjours","allDestinations":"Toutes les destinations","paymentInfo":"Moyens de paiement à l’agence",
+  "faq":"Questions fréquentes","newsletterSuccess":"Merci, votre inscription est enregistrée sur cet appareil.",
+  "tabHotelsNote":"Nous vous aidons à choisir un hôtel adapté à votre séjour. Contactez notre équipe pour les disponibilités."
+}

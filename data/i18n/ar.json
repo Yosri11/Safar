@@ -1,0 +1,15 @@
+{
+  "navHome":"الرئيسية","navFlights":"الرحلات","navPackages":"الإقامات","navOmra":"العمرة والحج","navDestinations":"الوجهات","navAbout":"من نحن","navContact":"اتصل بنا",
+  "contactUs":"تواصل معنا","heroEyebrow":"حكايتك القادمة تبدأ من هنا","heroTitle":"العالم أقرب مما تتخيل.","heroText":"انطلاقاً من تونس، نصائح موثوقة ورحلة مصممة خصيصاً لك.",
+  "flights":"رحلات الطيران","packages":"الإقامات","pilgrimage":"العمرة والحج","hotels":"الفنادق","search":"ابحث","from":"من","to":"إلى","departure":"الذهاب","return":"العودة",
+  "passengers":"المسافرون","cabin":"الدرجة","allOffers":"عرض كل العروض","popular":"انطلق بكل بساطة","popularSub":"رحلات مختارة لتناسب رغباتك القادمة.",
+  "deals":"عروض مميزة","why":"رحلتك بثقة وراحة","newsletter":"بعض الإلهام في بريدك","newsletterText":"أفكار سفر وعروض مختارة، بدون رسائل مزعجة.",
+  "email":"البريد الإلكتروني","subscribe":"اشترك","footerText":"رحلات مميزة من تونس.","indicative":"معلومات إرشادية، يرجى التحقق قبل السفر",
+  "results":"الرحلات المتاحة","noResults":"لا توجد رحلات تطابق هذه المعايير.","select":"اختر","quote":"اطلب عرض سعر","details":"اكتشف","fromPrice":"ابتداءً من",
+  "home":"الرئيسية","sort":"ترتيب حسب","cheapest":"الأقل سعراً","fastest":"الأسرع","earliest":"المغادرة مبكراً","filters":"تصفية","adults":"بالغون","children":"أطفال","infants":"رضّع",
+  "oneWay":"ذهاب فقط","roundTrip":"ذهاب وعودة","economy":"اقتصادية","bookRequest":"طلب حجز","required":"حقل مطلوب",
+  "name":"الاسم الكامل (كما في جواز السفر)","nationality":"الجنسية","birthDate":"تاريخ الميلاد","phone":"الهاتف","sendWhatsApp":"المتابعة عبر واتساب",
+  "print":"طباعة الملخص","allPackages":"كل الإقامات","allDestinations":"كل الوجهات","paymentInfo":"طرق الدفع في الوكالة",
+  "faq":"الأسئلة الشائعة","newsletterSuccess":"شكراً، تم حفظ اشتراكك على هذا الجهاز.",
+  "tabHotelsNote":"نساعدك في اختيار الفندق المناسب. تواصل مع فريقنا لمعرفة التوفر."
+}

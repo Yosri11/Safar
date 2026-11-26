@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light;
+  --color-primary: #124e59;
+  --color-primary-deep: #0c3944;
+  --color-primary-soft: #e4f0ef;
+  --color-accent: #d66b48;
+  --color-accent-dark: #9c3d27;
+  --color-ink: #1c3035;
+  --color-muted: #52666a;
+  --color-line: #d9e2df;
+  --color-sand: #f5f2ea;
+  --color-paper: #fffefa;
+  --color-white: #fff;
+  --color-success: #17684d;
+  --color-error: #a33b31;
+  --font-latin: "Inter", "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --font-arabic: "Cairo", "Tahoma", sans-serif;
+  --space-1: .35rem;
+  --space-2: .65rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4.5rem;
+  --radius-sm: .6rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --shadow-card: 0 12px 36px rgb(23 53 53 / 9%);
+  --container: 1180px;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] { color-scheme: dark; }
+}

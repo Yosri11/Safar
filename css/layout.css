@@ -1,0 +1,55 @@
+.topbar { color: #e9f2ee; background: var(--color-primary-deep); font-size: .78rem; }
+.topbar__inner { display: flex; min-height: 34px; align-items: center; justify-content: space-between; gap: 1rem; }
+.topbar a { text-decoration: none; }
+.header__inner { position: relative; display: flex; min-height: 82px; align-items: center; justify-content: space-between; gap: 1.2rem; }
+#site-header { position: sticky; z-index: 10; inset-block-start: 0; border-block-end: 1px solid var(--color-line); background: color-mix(in srgb, var(--color-paper) 94%, transparent); backdrop-filter: blur(12px); }
+.brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: .6rem; color: var(--color-primary-deep); text-decoration: none; }
+.brand__mark { display: grid; width: 42px; height: 42px; place-items: center; color: white; border-radius: 50% 50% 50% 12%; background: var(--color-accent); transform: rotate(-8deg); }
+.brand__mark svg { width: 24px; transform: rotate(8deg); }
+.brand__text { font-size: 1.08rem; font-weight: 850; line-height: 1.05; }
+.brand__text small { display: block; margin-block-start: .3rem; color: var(--color-muted); font-size: .52rem; letter-spacing: .13em; }
+.nav { display: flex; align-items: center; gap: clamp(.6rem, 1.5vw, 1.35rem); }
+.nav a { font-size: .87rem; font-weight: 650; text-decoration: none; }
+.header__actions { display: flex; align-items: center; gap: .45rem; }
+.select-compact { padding: .5rem .4rem; color: var(--color-ink); border: 0; background: transparent; font-size: .82rem; }
+.menu-toggle { display: none; }
+.footer-cta { padding-block: var(--space-6); color: white; background: var(--color-primary); }
+.footer-cta__inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.footer-cta h2 { margin-block-end: .6rem; }
+.footer-cta p { margin-block-end: 0; color: #e1efeb; }
+.newsletter-form { display: grid; width: min(100%, 470px); grid-template-columns: 1fr auto; gap: .55rem; }
+.newsletter-form input { min-height: 50px; border: 0; }
+.newsletter-form .form-message { grid-column: 1 / -1; color: white; }
+.footer-main { padding-block: var(--space-6) var(--space-3); color: #eff5f3; background: #102f35; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 2rem; }
+.footer-grid > div { display: flex; flex-direction: column; align-items: flex-start; gap: .65rem; }
+.footer-grid h3 { margin-block-end: .2rem; font-size: 1rem; }
+.footer-grid p, .footer-grid a { color: #d3e2de; font-size: .9rem; }
+.brand--footer { color: white; }
+.brand--footer .brand__text small { color: #c1d5d0; }
+.footer-bottom { display: flex; justify-content: space-between; gap: 1rem; margin-block-start: var(--space-5); padding-block: 1rem; border-block-start: 1px solid #3c595d; font-size: .8rem; }
+.footer-bottom div { display: flex; flex-wrap: wrap; gap: 1rem; }
+.footer-bottom a { color: #d3e2de; }
+@media (max-width: 1020px) {
+  .header__inner { flex-wrap: wrap; min-height: 74px; }
+  .menu-toggle { display: grid; width: 42px; height: 42px; place-content: center; gap: 5px; margin-inline-start: auto; border: 1px solid var(--color-line); border-radius: 50%; background: transparent; }
+  .menu-toggle > span:not(.sr-only) { width: 18px; height: 2px; background: var(--color-primary); }
+  .nav { position: absolute; inset-block-start: 100%; inset-inline: 0; display: none; align-items: stretch; padding: 1rem 1.25rem; border-block-start: 1px solid var(--color-line); background: var(--color-paper); box-shadow: var(--shadow-card); }
+  .nav--open { display: flex; flex-direction: column; }
+  .nav a { padding: .5rem; }
+  .header__actions { margin-inline-start: auto; }
+}
+@media (max-width: 680px) {
+  .topbar__inner { min-height: 32px; justify-content: center; }
+  .topbar__inner span, .topbar__inner a:first-child { display: none; }
+  .header__inner { gap: .6rem; }
+  .brand__mark { width: 36px; height: 36px; }
+  .brand__text { font-size: .95rem; }
+  .header__actions { width: 100%; justify-content: flex-end; padding-block-end: .65rem; }
+  .menu-toggle { margin-inline-start: auto; }
+  .header__contact { margin-inline-start: auto; }
+  .footer-cta__inner { align-items: stretch; flex-direction: column; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-bottom { flex-direction: column; }
+}
+@media (max-width: 390px) { .footer-grid { grid-template-columns: 1fr; } }
